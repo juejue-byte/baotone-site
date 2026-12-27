@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BaoTone — Hear Your Own Voice Speak Clear Chinese</title>
+  <style>
+    :root { --bg:#FAF7F0; --card:#FFFFFF; --ink:#1F1D1A; --muted:#5E584F; --jade:#1E7A5F; --border:#E6DDD0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#171614; --card:#23211D; --ink:#F6F2EA; --muted:#B5AEA2; --jade:#4ECBA2; --border:#38342E; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Rounded","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:760px; margin:0 auto; padding:56px 24px; }
+    .badge { display:inline-block; padding:6px 14px; border-radius:999px; background:rgba(30,122,95,.14); color:var(--jade); font-weight:600; font-size:13px; }
+    h1 { font-size:clamp(32px,5vw,46px); line-height:1.12; margin:16px 0 12px; letter-spacing:-.02em; }
+    p.lead { font-size:18px; color:var(--muted); margin:0 0 28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:24px; margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:24px 0; }
+    .tile { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:18px; }
+    .tile h3 { margin:0 0 6px; font-size:16px; }
+    .tile p { margin:0; font-size:14px; color:var(--muted); }
+    nav { display:flex; gap:18px; flex-wrap:wrap; margin-top:32px; font-size:14px; }
+    a { color:var(--jade); text-decoration:none; font-weight:600; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">iOS 17+ · 100% On-Device Audio</span>
+    <h1>Hear your own voice nail Mandarin tones.</h1>
+    <p class="lead">BaoTone turns every practice phrase into an instant own-voice mirror — backed by peer-reviewed Golden Speaker research, with zero audio ever leaving your iPhone.</p>
+    <div class="grid">
+      <div class="tile"><h3>Own-Voice Mirror</h3><p>Hear your raw take and your own voice speaking clean tones back-to-back in under a second.</p></div>
+      <div class="tile"><h3>Calligraphy Ink Ribbon</h3><p>Watch your pitch glide smoothly against natural spoken Mandarin tone sandhi guides.</p></div>
+      <div class="tile"><h3>100% Private Offline</h3><p>All pitch tracking and voice tuning runs locally on your iPhone — works even on flights.</p></div>
+    </div>
+    <nav>
+      <a href="./support.html#contact">Contact Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Use</a>
+    </nav>
+  </main>
+</body>
+</html>

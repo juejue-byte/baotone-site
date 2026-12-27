@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open-Source Licenses &amp; Research Credits — BaoTone</title>
+  <style>
+    :root { --bg:#FAF7F0; --card:#FFFFFF; --ink:#1F1D1A; --muted:#5E584F; --jade:#1E7A5F; --border:#E6DDD0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#171614; --card:#23211D; --ink:#F6F2EA; --muted:#B5AEA2; --jade:#4ECBA2; --border:#38342E; }
+    }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 24px; }
+    .item { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin-bottom:12px; }
+    .item h3 { margin:0 0 4px; font-size:16px; display:flex; justify-content:space-between; gap:12px; }
+    .lic { font-size:12px; color:var(--jade); font-weight:700; }
+    p { margin:4px 0 0; color:var(--muted); font-size:14px; }
+    a { color:var(--jade); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">← BaoTone Home</a></p>
+    <h1>Open-Source Licenses &amp; Research Credits</h1>
+    <p style="margin-bottom:24px;">BaoTone is built on audited, commercially permissive open-source software and peer-reviewed linguistics research.</p>
+
+    <div class="item"><h3>WORLD Vocoder <span class="lic">BSD-3-Clause</span></h3><p>Masanori Morise (<a href="https://github.com/mmorise/World">mmorise/World</a>). Patent-free on-device speech analysis and pitch synthesis.</p></div>
+    <div class="item"><h3>Signalsmith Stretch <span class="lic">MIT</span></h3><p>Signalsmith Audio (<a href="https://github.com/Signalsmith-Audio/signalsmith-stretch">signalsmith-stretch</a>). Formant-preserving slow playback.</p></div>
+    <div class="item"><h3>SwiftF0 <span class="lic">MIT</span></h3><p>Lars Nieradzik (<a href="https://github.com/lars76/swift-f0">lars76/swift-f0</a>). Lightweight on-device pitch estimation.</p></div>
+    <div class="item"><h3>ZIPA-CR-SMALL-500k (W8) <span class="lic">CC-BY-4.0</span></h3><p>Jian Zhu et al. (ACL 2025, <em>ZIPA: A family of efficient speech models for multilingual phone recognition</em>); weight-only INT8 ONNX conversion by Cruize Music.</p></div>
+    <div class="item"><h3>OpenVoice v2 (ToneColorConverter) <span class="lic">MIT</span></h3><p>MyShell.ai (<a href="https://github.com/myshell-ai/OpenVoice">myshell-ai/OpenVoice</a>). Standalone MIT ToneColorConverter weights only.</p></div>
+    <div class="item"><h3>ONNX Runtime <span class="lic">MIT</span></h3><p>Microsoft Corporation. On-device model execution.</p></div>
+    <div class="item"><h3>Offline Evaluation Attribution — OMPAL Corpus <span class="lic">CC-BY-4.0</span></h3><p>Wen-Wei Hsieh et al. (Interspeech 2025, <em>OMPAL: Bridging Speech and Learning with an Open-Source Mandarin Pronunciation Assessment Corpus for Global Learners</em>). Used offline for grading calibration and research evaluation only; not bundled in the app binary.</p></div>
+    <div class="item"><h3>Peer-Reviewed Self-Voice Science</h3><p>Felps, Bortfeld &amp; Gutierrez-Osuna (2009); Ding et al. (2019, <em>Golden Speaker Builder</em>); De Meo et al. (2012); Pellegrino &amp; Vigliano (2015, 2024).</p></div>
+  </main>
+</body>
+</html>

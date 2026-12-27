@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BaoTone — Own-Voice Mandarin Tone Coach for iPhone</title>
-  <meta name="description" content="Say any Mandarin phrase once and hear it played back in your own voice with clear tones. Simple, playful, 100% offline on iPhone." />
+  <title>BaoTone — Science-Backed Own-Voice Mandarin Tone Coach</title>
+  <meta name="description" content="Built on peer-reviewed Golden Speaker speech science. Say any Mandarin phrase once and hear it played back in your own voice with clear tones — 100% offline on iPhone." />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
   <script src="./theme.js"></script>
@@ -18,7 +18,8 @@
         <span class="seal-mark" aria-hidden="true">包</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a class="nav-how" href="#how">How It Works</a>
+        <a class="nav-hide-sm" href="#science">Science</a>
+        <a class="nav-hide-sm" href="#how">How It Works</a>
         <a href="./privacy.html">Privacy</a>
         <a href="./support.html#contact">Support</a>
         <button class="theme-toggle" type="button" data-theme-toggle>☾ Dark</button>
@@ -29,42 +30,54 @@
   <main>
     <section class="hero">
       <div class="container hero-grid">
-        <div>
-          <h1>Hear your own voice speak clear Mandarin.</h1>
-          <p class="lead">
-            Say a phrase once. BaoTone plays it right back in your own voice with clear tones, encouraging feedback, and playful ink ribbons — completely offline on iPhone.
-          </p>
-
-          <div class="audio-mirror" aria-label="Own-voice Mandarin audio comparison">
-            <div class="mirror-top">
-              <div class="mirror-phrase">
-                <span class="mirror-hanzi">有四個房間</span>
-                <span class="mirror-pinyin">yǒu sì ge fángjiān · “There are four rooms”</span>
-              </div>
-              <span id="mirror-status" class="mirror-status">Listen to one real take</span>
-            </div>
-
-            <!-- Live 9fps jittery hand-drawn ink ribbon -->
-            <svg id="mirror-svg" class="mirror-svg" viewBox="0 0 460 78" aria-hidden="true">
-              <line x1="6" y1="18" x2="454" y2="18" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
-              <line x1="6" y1="44" x2="454" y2="44" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
-              <line x1="6" y1="68" x2="454" y2="68" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
-              <path id="curve-corridor" fill="none" stroke="var(--jade)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.14" />
-              <path id="curve-before" fill="none" stroke="var(--persimmon)" stroke-width="2.9" stroke-dasharray="6 5" stroke-linecap="round" opacity="0.6" />
-              <path id="curve-clear" fill="none" stroke="var(--jade)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" />
-              <circle id="playhead" cx="16" cy="48" r="5.5" fill="var(--jade)" opacity="0" />
-            </svg>
-
-            <div class="mirror-controls">
-              <button id="btn-both" class="btn-primary" type="button">
-                <span aria-hidden="true">▶</span> Play Both A → B
-              </button>
-              <button id="btn-before" class="btn-quiet" type="button">A · Original</button>
-              <button id="btn-clear" class="btn-quiet" type="button">B · Same Voice, Clear</button>
-            </div>
+        <div class="hero-left">
+          <div>
+            <h1>Hear your own voice speak clear Mandarin.</h1>
+            <p class="lead">
+              Built on peer-reviewed “Golden Speaker” speech science. Record a phrase once, and BaoTone plays it back in your own voice with accurate tones — 100% offline on iPhone.
+            </p>
           </div>
 
-          <p class="hero-note">Coming soon on the App Store for iPhone (iOS 17+). Light &amp; Dark themes · 100% offline.</p>
+          <div>
+            <div class="audio-mirror" aria-label="Own-voice Mandarin audio comparison">
+              <div class="mirror-top">
+                <div class="mirror-phrase-stack">
+                  <span class="mirror-hanzi">有四個房間</span>
+                  <span class="mirror-pinyin">yǒu sì ge fángjiān · “There are four rooms”</span>
+                </div>
+                <span id="mirror-status" class="mirror-status">Listen to one real take</span>
+              </div>
+
+              <!-- Flush edge-to-edge 5-syllable jittery ink ribbon -->
+              <svg id="mirror-svg" class="mirror-svg" viewBox="0 0 520 82" aria-hidden="true">
+                <line x1="2" y1="16" x2="518" y2="16" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
+                <line x1="2" y1="44" x2="518" y2="44" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
+                <line x1="2" y1="70" x2="518" y2="70" stroke="currentColor" opacity="0.09" stroke-dasharray="3 5" />
+                <path id="curve-corridor" fill="none" stroke="var(--jade)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.14" />
+                <path id="curve-before" fill="none" stroke="var(--persimmon)" stroke-width="2.9" stroke-dasharray="6 5" stroke-linecap="round" opacity="0.62" />
+                <path id="curve-clear" fill="none" stroke="var(--jade)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" />
+                <circle id="playhead" cx="10" cy="48" r="5.5" fill="var(--jade)" opacity="0" />
+              </svg>
+
+              <div class="mirror-syllables" aria-hidden="true">
+                <div class="msyl"><strong>有</strong><span>yǒu · T3</span></div>
+                <div class="msyl"><strong>四</strong><span>sì · T4</span></div>
+                <div class="msyl"><strong>個</strong><span>ge · T5</span></div>
+                <div class="msyl is-focus"><strong>房</strong><span>fáng · T2 ↑</span></div>
+                <div class="msyl"><strong>間</strong><span>jiān · T1</span></div>
+              </div>
+
+              <div class="mirror-controls">
+                <button id="btn-both" class="btn-primary" type="button">
+                  <span aria-hidden="true">▶</span> Play Both A → B
+                </button>
+                <button id="btn-before" class="btn-quiet" type="button">A · Original</button>
+                <button id="btn-clear" class="btn-quiet" type="button">B · Same Voice, Clear</button>
+              </div>
+            </div>
+
+            <p class="hero-note">Coming soon on the App Store for iPhone (iOS 17+). Light &amp; Dark themes · Zero cloud uploads.</p>
+          </div>
         </div>
 
         <!-- 100% Programmatic 2D Duolingo-style Cartoon Steamer Bao Stage -->
@@ -73,10 +86,50 @@
           <div id="bao-mood-chip" class="bao-mood-chip">Tap Play Both to hear Bao react</div>
           <div class="bao-outfit-dots" role="group" aria-label="Try Bao outfits">
             <button class="outfit-pill active" type="button" data-outfit="classic">Classic</button>
-            <button class="outfit-pill" type="button" data-outfit="hat">Sun Hat</button>
-            <button class="outfit-pill" type="button" data-outfit="scarf">Tea Scarf</button>
+            <button class="outfit-pill" type="button" data-outfit="hat">Bamboo Hat</button>
+            <button class="outfit-pill" type="button" data-outfit="scarf">Matcha Scarf</button>
+            <button class="outfit-pill" type="button" data-outfit="lantern">Night Lantern</button>
             <button class="outfit-pill" type="button" data-outfit="chef">Chef</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Peer-Reviewed Speech Science Section -->
+    <section id="science" class="section-band">
+      <div class="container">
+        <h2 class="section-heading">Backed by 20+ years of peer-reviewed speech science.</h2>
+        <p class="section-sub">
+          Most apps only play a stranger’s voice or mark you red. BaoTone turns three replicated phonetics lab findings into a two-minute daily habit.
+        </p>
+
+        <div class="science-grid">
+          <article class="science-col">
+            <div class="sci-stat">Golden Speaker</div>
+            <h3>Your own voice is your best model</h3>
+            <p>
+              Imitating a stranger forces your brain to translate between two different vocal tracts. Hearing your own voice resynthesized with accurate prosody improves fluency and comprehensibility measurably more naturally.
+            </p>
+            <div class="sci-cite">Probst et al., <em>Speech Communication</em> (2002); Felps et al. (2009); Ding et al., <em>Golden Speaker Builder</em> (2019); Pellegrino &amp; Vigliano, <em>Languages</em> (2024).</div>
+          </article>
+
+          <article class="science-col">
+            <div class="sci-stat">~50% fixed</div>
+            <h3>Visual pitch contours remove guesswork</h3>
+            <p>
+              When first-year Mandarin learners compared their own pitch contours side-by-side against native curves, they corrected nearly half of their previously missed tones after just two sessions (<em>p</em> &lt; .001).
+            </p>
+            <div class="sci-cite">Chun, Jiang &amp; Ávila, <em>Pronunciation in Second Language Learning &amp; Teaching</em> (PSLLT, 2012/2015).</div>
+          </article>
+
+          <article class="science-col">
+            <div class="sci-stat">+21% at 6 mo</div>
+            <h3>Minimal pairs build lasting tone memory</h3>
+            <p>
+              Two weeks of contrasting real tone pairs like 买 (<em>mǎi</em>, buy) vs 卖 (<em>mài</em>, sell) boosted tone accuracy 21%, carried over into speaking, generalized to new words (+18%) and voices (+25%), and lasted 6 months later.
+            </p>
+            <div class="sci-cite">Wang, Spence, Jongman &amp; Sereno, <em>Journal of the Acoustical Society of America</em> (JASA, 1999 &amp; 2003).</div>
+          </article>
         </div>
       </div>
     </section>
@@ -94,22 +147,29 @@
             <li>
               <span class="ed-num">01</span>
               <div class="ed-body">
-                <h3>Hand-drawn tone ribbons with generous scoring</h3>
-                <p>Follow playful jittery ink lines as you speak. Scoring focuses on your natural tone contour instead of nitpicking pitch height, and Tone-3 shifts (<em>nǐ hǎo → ní hǎo</em>) update automatically.</p>
+                <h3>Jittery ink ribbons &amp; per-syllable clarity</h3>
+                <p>Generous contour-first scoring focuses on natural tone glides instead of nitpicking pitch height, highlights each syllable individually, and resolves Tone-3 sandhi (<em>nǐ hǎo → ní hǎo</em>) automatically.</p>
               </div>
             </li>
             <li>
               <span class="ed-num">02</span>
               <div class="ed-body">
-                <h3>Minimal mouth guides and 0.75× slow playback</h3>
-                <p>Open clean 2D tongue guides for tricky sounds (<em>x, q, j, zh, ü</em>), or slow your corrected voice down without robotic distortion.</p>
+                <h3>Minimal mouth guides &amp; 0.75× playback</h3>
+                <p>Glance at clean 2D tongue diagrams for tricky Mandarin sounds (<em>x, q, j, zh, ü</em>), or slow your own corrected voice down without robotic distortion.</p>
               </div>
             </li>
             <li>
               <span class="ed-num">03</span>
               <div class="ed-body">
-                <h3>Real-world phrases and Tone Twins</h3>
-                <p>Call Grandma, order dim sum, handle cards and taxis, and drill mixups like 买 (<em>mǎi</em>, buy) vs 卖 (<em>mài</em>, sell) to unlock outfits for Bao.</p>
+                <h3>Everyday packs, Tone Transitions &amp; custom phrases</h3>
+                <p>Call Grandma, order dim sum, drill 2-syllable transitions and Tone Twins, or type any Mandarin phrase you’re studying with automatic Tone-3 rules.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ed-num">04</span>
+              <div class="ed-body">
+                <h3>100% private on iPhone — zero cloud servers</h3>
+                <p>Unlike cloud pronunciation apps that send your voice to remote APIs, BaoTone analyzes and resynthesizes your voice directly on device with no account required.</p>
               </div>
             </li>
           </ol>
@@ -120,11 +180,14 @@
     <section class="section-band">
       <div class="container privacy-grid">
         <div class="privacy-copy">
-          <h2 class="section-heading">Your voice never leaves your iPhone.</h2>
+          <h2 class="section-heading">Private on iPhone. Playful every day.</h2>
           <p>
-            Every take, pitch trace, and corrected playback runs locally on your device. No account wall, no cloud voice uploads, and one-tap local reset anytime in Settings.
+            No login wall, no cloud voice uploads, and zero streak-shame punishment. Earn Steam XP at your own pace to unlock outfits for Bao, and wipe all local data anytime in one tap.
           </p>
-          <a class="text-link" href="./privacy.html">Read the Privacy Policy →</a>
+          <div class="link-row">
+            <a class="text-link" href="./privacy.html">Read the Privacy Policy →</a>
+            <a class="text-link" href="./licenses.html">Research &amp; Open-Source Credits →</a>
+          </div>
         </div>
 
         <div id="vector-cast-panel" class="cast-panel" aria-label="Unlockable Steamer Bao vector outfits"></div>
@@ -169,8 +232,8 @@
         if (outfit === "classic" || outfit === "scarf" || outfit === "lantern") {
           steam = `
             <g stroke="var(--ink)" stroke-width="2.1" fill="none" stroke-linecap="round" opacity="0.34">
-              <path d="M38 16 C${34 + +j(1)} 12, ${41 + +j(2)} 8.5, ${38 + +j(3)} 3.5"/>
-              <path d="M62 17 C${59 + +j(4)} 13, ${66 + +j(5)} 9.5, ${62 + +j(6)} 4.5"/>
+              <path d="M38 15 C${34 + +j(1)} 11, ${41 + +j(2)} 8, ${38 + +j(3)} 3"/>
+              <path d="M62 16 C${59 + +j(4)} 12, ${66 + +j(5)} 9, ${62 + +j(6)} 4"/>
             </g>`;
         }
 
@@ -213,11 +276,11 @@
             <line x1="65" y1="77" x2="75.5" y2="76.5" stroke="#E6F4EF" stroke-width="2.0" stroke-linecap="round"/>`;
         } else if (outfit === "lantern") {
           outfitSVG = `
-            <line x1="68" y1="63" x2="87" y2="29" stroke="#8C5A2B" stroke-width="2.5" stroke-linecap="round"/>
-            <circle cx="86" cy="44" r="12" fill="#F8BC4C" opacity="0.28"/>
-            <rect x="79.5" y="36" width="13" height="16" rx="6" fill="#F9C661" stroke="${ink}" stroke-width="2.2"/>
-            <rect x="82.5" y="34" width="7" height="2.4" rx="1" fill="${ink}"/>
-            <rect x="82.5" y="51.6" width="7" height="2.4" rx="1" fill="${ink}"/>`;
+            <line x1="67" y1="63" x2="85" y2="30" stroke="#8C5A2B" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="84.5" cy="44" r="11.5" fill="#F8BC4C" opacity="0.28"/>
+            <rect x="78" y="36" width="13" height="16" rx="6" fill="#F9C661" stroke="${ink}" stroke-width="2.2"/>
+            <rect x="81" y="34" width="7" height="2.4" rx="1" fill="${ink}"/>
+            <rect x="81" y="51.6" width="7" height="2.4" rx="1" fill="${ink}"/>`;
         } else if (outfit === "chef") {
           outfitSVG = `
             <path d="M34 25 L33 18 C27.5 12 33.5 5 42 8 C46 3 54 3 58 8 C66.5 5 72.5 12 67 18 L66 25 Z" fill="#FFF" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
@@ -229,7 +292,7 @@
              <path d="M${84 + +j(9, 1)} ${18 + +j(10, 1)} Q84 23 89 23 Q84 23 84 28 Q84 23 79 23 Q84 23 84 18 Z" fill="${jade}"/>`
           : "";
 
-        return `<svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        return `<svg viewBox="-4 -4 108 108" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
           ${halo}${steam}
           <ellipse cx="50" cy="66" rx="37" ry="9" fill="${bDark}" stroke="${ink}" stroke-width="2.7"/>
           <path d="M22 62 C18 46, 24 34, 34 29 Q38 25 43 21 Q46 17 50 18 Q54 17 57 21 Q62 25 66 29 C76 34, 82 46, 78 62 Q72 70 50 70 Q28 70 22 62 Z" fill="${dough}"/>
@@ -252,10 +315,10 @@
         </svg>`;
       }
 
-      // Build bottom vector outfit cast panel
+      // Bottom 4-outfit vector cast (uniform labels matching app & hero)
       const castHost = document.getElementById("vector-cast-panel");
       const castItems = [
-        { outfit: "hat", label: "Bamboo Sun Hat" },
+        { outfit: "hat", label: "Bamboo Hat" },
         { outfit: "scarf", label: "Matcha Scarf" },
         { outfit: "lantern", label: "Night Lantern" },
         { outfit: "chef", label: "Dim Sum Chef" },
@@ -264,20 +327,21 @@
         (c) => `<div class="cast-item">${renderBaoSVG({ mood: "idle", outfit: c.outfit })}<span>${c.label}</span></div>`
       ).join("");
 
-      // Jittery hand-drawn tone ribbon builder
+      // 5 equal 104px syllable columns across full 520px SVG width -> pixel-aligned with .mirror-syllables!
+      // Col centers: 52, 156, 260, 364, 468
       const segsClear = [
-        [[16, 48], [42, 62], [68, 62], [92, 48]],
-        [[112, 20], [140, 35], [164, 51], [186, 64]],
-        [[206, 46], [226, 46], [246, 46]],
-        [[266, 58], [298, 46], [328, 30], [354, 18]],
-        [[374, 20], [409, 20], [444, 20]],
+        [[10, 48], [38, 66], [66, 66], [94, 48]],
+        [[114, 18], [142, 34], [170, 50], [198, 66]],
+        [[222, 46], [260, 46], [298, 46]],
+        [[322, 60], [350, 46], [378, 30], [406, 16]],
+        [[426, 18], [468, 18], [510, 18]],
       ];
       const segsBefore = [
-        [[16, 48], [42, 62], [68, 62], [92, 48]],
-        [[112, 20], [140, 35], [164, 51], [186, 64]],
-        [[206, 46], [226, 46], [246, 46]],
-        [[266, 56], [296, 57], [326, 56], [354, 54]],
-        [[374, 20], [409, 20], [444, 20]],
+        [[10, 48], [38, 66], [66, 66], [94, 48]],
+        [[114, 18], [142, 34], [170, 50], [198, 66]],
+        [[222, 46], [260, 46], [298, 46]],
+        [[322, 58], [350, 59], [378, 58], [406, 56]],
+        [[426, 18], [468, 18], [510, 18]],
       ];
 
       function buildJitterPath(segs, boil, amp = 2.0, seedBase = 1) {
@@ -292,9 +356,9 @@
           }
           dense.push(pts[pts.length - 1]);
           const jpts = dense.map(([x, y], i) => {
-            const taper = (i === 0 || i === dense.length - 1) ? 0.3 : 1.0;
+            const taper = (i === 0 || i === dense.length - 1) ? 0.25 : 1.0;
             const dy = Math.sin((i * 19 + boil * 7 + sIdx * 11 + seedBase) * 1.13) * amp * taper;
-            const dx = Math.cos((i * 13 + boil * 5 + sIdx * 7 + seedBase) * 0.91) * (amp * 0.4) * taper;
+            const dx = Math.cos((i * 13 + boil * 5 + sIdx * 7 + seedBase) * 0.91) * (amp * 0.35) * taper;
             return [x + dx, y + dy];
           });
           let d = `M ${jpts[0][0].toFixed(1)} ${jpts[0][1].toFixed(1)}`;
@@ -320,8 +384,8 @@
 
       function repaintVectors() {
         heroHost.innerHTML = renderBaoSVG({ mood: currentMood, outfit: currentOutfit, blink: isBlink, boil: boilFrame });
-        const clearD = buildJitterPath(segsClear, boilFrame, 2.1, 3);
-        const beforeD = buildJitterPath(segsBefore, boilFrame, 1.9, 17);
+        const clearD = buildJitterPath(segsClear, boilFrame, 2.0, 3);
+        const beforeD = buildJitterPath(segsBefore, boilFrame, 1.8, 17);
         curveCorridor.setAttribute("d", clearD);
         curveClear.setAttribute("d", clearD);
         curveBefore.setAttribute("d", beforeD);
@@ -330,14 +394,10 @@
       repaintVectors();
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (!reducedMotion) {
-        setInterval(() => {
-          boilFrame = (boilFrame + 1) % 24;
-          repaintVectors();
-        }, 125); // ~8fps playful boiling line
+        setInterval(() => { boilFrame = (boilFrame + 1) % 24; repaintVectors(); }, 125);
         setInterval(() => {
           if (currentMood !== "idle") return;
-          isBlink = true;
-          repaintVectors();
+          isBlink = true; repaintVectors();
           setTimeout(() => { isBlink = false; repaintVectors(); }, 140);
         }, 3600);
       }
@@ -351,7 +411,6 @@
         });
       });
 
-      // Audio comparison player synced with cartoon Bao mood
       const audioBefore = new Audio("./assets/audio/take-before.mp3");
       const audioClear = new Audio("./assets/audio/take-clear.mp3");
       audioBefore.preload = "auto";
@@ -368,10 +427,8 @@
       function stopAll() {
         clearTimeout(seqTimer);
         cancelAnimationFrame(rafId);
-        audioBefore.pause();
-        audioClear.pause();
-        audioBefore.currentTime = 0;
-        audioClear.currentTime = 0;
+        audioBefore.pause(); audioClear.pause();
+        audioBefore.currentTime = 0; audioClear.currentTime = 0;
         btnBefore.classList.remove("active-before");
         btnClear.classList.remove("active-clear");
         statusEl.classList.remove("is-before");
@@ -400,13 +457,13 @@
           moodChip.textContent = "Listening to original take…";
           btnBefore.classList.add("active-before");
           statusEl.classList.add("is-before");
-          statusEl.textContent = "Playing A · Original take (房 flat)";
+          statusEl.textContent = "Playing A · Original (房 flat)";
           curveBefore.setAttribute("opacity", "1");
           curveClear.setAttribute("opacity", "0.28");
           repaintVectors();
           audioBefore.onended = () => {
             curveClear.setAttribute("opacity", "0.96");
-            curveBefore.setAttribute("opacity", "0.6");
+            curveBefore.setAttribute("opacity", "0.62");
             playhead.setAttribute("opacity", "0");
             if (onDone) onDone();
             else {
@@ -423,15 +480,15 @@
           currentMood = "celebrating";
           moodChip.textContent = "Same voice — clear rising 房!";
           btnClear.classList.add("active-clear");
-          statusEl.textContent = "Playing B · Same voice, clear rising 房";
+          statusEl.textContent = "Playing B · Same voice, clear 房 ↑";
           curveClear.setAttribute("opacity", "1");
           curveBefore.setAttribute("opacity", "0.35");
           repaintVectors();
           audioClear.onended = () => {
-            curveBefore.setAttribute("opacity", "0.6");
+            curveBefore.setAttribute("opacity", "0.62");
             playhead.setAttribute("opacity", "0");
             btnClear.classList.remove("active-clear");
-            statusEl.textContent = "Same voice · 房 rises into Tone 2";
+            statusEl.textContent = "Same voice · 房 rises cleanly";
             setTimeout(() => { currentMood = "idle"; repaintVectors(); }, 1200);
             if (onDone) onDone();
           };

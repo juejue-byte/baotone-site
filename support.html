@@ -4,58 +4,80 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support — BaoTone</title>
-  <style>
-    :root { --bg:#FAF7F0; --card:#FFFFFF; --ink:#1F1D1A; --muted:#5E584F; --jade:#1E7A5F; --border:#E6DDD0; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg:#171614; --card:#23211D; --ink:#F6F2EA; --muted:#B5AEA2; --jade:#4ECBA2; --border:#38342E; }
-    }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
-    .wrap { max-width:680px; margin:0 auto; padding:48px 24px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; margin-top:20px; }
-    label { display:block; font-weight:600; font-size:14px; margin:14px 0 6px; }
-    input, select, textarea { width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--border); background:var(--bg); color:var(--ink); font-size:15px; font-family:inherit; }
-    button { margin-top:18px; width:100%; padding:14px; border:0; border-radius:14px; background:var(--jade); color:#fff; font-weight:700; font-size:16px; cursor:pointer; }
-    button:disabled { opacity:.6; cursor:not-allowed; }
-    #form-status { margin-top:12px; font-size:14px; font-weight:600; color:var(--jade); min-height:20px; }
-    a { color:var(--jade); }
-  </style>
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <main class="wrap">
-    <p><a href="./index.html">← BaoTone Home</a></p>
-    <h1>BaoTone Support</h1>
-    <p style="color:var(--muted);">Need help with microphone routing, own-voice playback, or subscriptions? Send us a note below and we'll respond promptly.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/icon-light.png" alt="BaoTone app icon" />
+        <span class="brand-name">BaoTone</span>
+        <span class="seal-mark" aria-hidden="true">包</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./index.html#how">How It Works</a>
+        <a href="./privacy.html">Privacy</a>
+        <a class="current" href="./support.html#contact">Support</a>
+      </nav>
+    </div>
+  </header>
 
-    <section id="contact" class="card">
-      <form id="support-form" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="22474bc3-3b7b-4eb6-ac8c-f58f72166434" />
-        <input type="hidden" name="from_name" value="BaoTone Support" />
-        <input type="hidden" name="app" value="BaoTone (iOS)" />
-        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+  <main class="doc-page">
+    <div class="container-narrow">
+      <h1>Support</h1>
+      <p class="doc-meta">Help with microphone routing, own-voice playback, phrase requests, or Apple subscriptions.</p>
 
-        <label for="email">Your Email</label>
-        <input id="email" name="email" type="email" required placeholder="you@example.com" />
+      <section id="contact" class="support-form">
+        <form id="support-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="22474bc3-3b7b-4eb6-ac8c-f58f72166434" />
+          <input type="hidden" name="from_name" value="BaoTone Support" />
+          <input type="hidden" name="app" value="BaoTone (iOS)" />
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
 
-        <label for="topic">Topic</label>
-        <select id="topic" name="topic">
-          <option value="Audio & Practice">Audio &amp; Practice</option>
-          <option value="Billing & Subscription">Billing &amp; Subscription</option>
-          <option value="Phrase Request">Phrase Request</option>
-          <option value="Bug Report">Bug Report</option>
-        </select>
+          <div class="field">
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
 
-        <label for="subject-input">Summary</label>
-        <input id="subject-input" name="subject_summary" type="text" required placeholder="Short summary of how we can help" />
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="Audio & Practice">Audio &amp; Practice</option>
+              <option value="Billing & Subscription">Billing &amp; Subscription</option>
+              <option value="Phrase Request">Phrase Request</option>
+              <option value="Bug Report">Bug Report</option>
+            </select>
+          </div>
 
-        <label for="message">Details</label>
-        <textarea id="message" name="message" rows="5" required placeholder="Include your iPhone model or iOS version if reporting an audio issue."></textarea>
+          <div class="field">
+            <label for="subject-input">Summary</label>
+            <input id="subject-input" name="subject_summary" type="text" required placeholder="Short summary of how we can help" />
+          </div>
 
-        <button id="submit-btn" type="submit">Send Message</button>
-        <div id="form-status" role="status" aria-live="polite"></div>
-      </form>
-    </section>
+          <div class="field">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Include your iPhone model or iOS version if reporting an audio issue."></textarea>
+          </div>
+
+          <button id="submit-btn" class="btn-primary" type="submit">Send Message</button>
+          <div id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 BaoTone</span>
+      <div class="footer-links">
+        <a href="./support.html#contact">Support</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./licenses.html">Open-Source Licenses</a>
+      </div>
+    </div>
+  </footer>
 
   <script>
     const form = document.getElementById("support-form");
@@ -64,7 +86,7 @@
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       btn.disabled = true;
-      statusEl.textContent = "Sending...";
+      statusEl.textContent = "Sending…";
       const data = new FormData(form);
       const topic = data.get("topic") || "Support";
       const summary = data.get("subject_summary") || "Message";
@@ -76,7 +98,7 @@
           headers: { "Accept": "application/json" }
         });
         if (res.ok) {
-          statusEl.textContent = "Thanks! Your message has been sent.";
+          statusEl.textContent = "Thanks — your message has been sent.";
           form.reset();
         } else {
           statusEl.textContent = "Could not send right now. Please try again in a moment.";
